@@ -28,7 +28,7 @@ I am currently learning cybersecurity with a focus on practical skills, secure t
 
 My goal is to build a strong foundation in ethical hacking, networking, Linux, web security, and defensive security while documenting my progress through GitHub.
 
-Since this is a new GitHub account, my repositories will be added gradually as I complete labs, notes, scripts, and beginner-friendly security projects.
+This profile includes published projects and research notes alongside ongoing learning.
 
 ---
 
@@ -147,18 +147,14 @@ Since this is a new GitHub account, my repositories will be added gradually as I
 
 ---
 
-## Repository Status
+## Selected Public Projects
 
-This is a new GitHub account, so public repositories will be added step by step.
+- [AVENTIX](https://github.com/AkshatSingh-CS/AVENTIX) — Django and pandas dashboard for descriptive campus-event analytics.
+- [Adversarial Prompt Scanner](https://github.com/AkshatSingh-CS/adversarial-prompt-scanner) — FastAPI-based prompt risk screening and explanations.
+- [AI Deepfake Detection Study](https://github.com/AkshatSingh-CS/AI-Deepfake-Detection-Study) — Research notes on detection methods, datasets, metrics and limitations.
+- [AION — The Future Inverter](https://github.com/AkshatSingh-CS/AION-The-Future-Inverter) — Synthetic scenario simulator for comparing hypothetical resilience interventions.
+- [Portfolio](https://github.com/AkshatSingh-CS/my-profile) — Selected work and leadership experience in a static website.
 
-Upcoming repository types may include:
-
-- Cybersecurity learning notes
-- Linux and networking practice
-- Python scripts for security learning
-- Web security practice documentation
-- Ethical hacking lab writeups
-- Beginner-friendly security projects
 
 ---
 
@@ -181,13 +177,7 @@ Upcoming repository types may include:
 
 ## GitHub Activity
 
-<div align="center">
-
-<p>
-  GitHub stats will become more meaningful as repositories and contributions are added over time.
-</p>
-
-</div>
+[Browse public repositories](https://github.com/AkshatSingh-CS?tab=repositories) for source code, documentation and project progress.
 
 ---
 
